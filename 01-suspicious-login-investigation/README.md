@@ -19,7 +19,6 @@ A fictional user has multiple failed login attempts followed by a successful log
 5. Recommend additional investigation steps.
 
 ## Findings
-## Findings
 
 ### 1. Repeated Failed Login Attempts
 The user `alice` had three consecutive failed login attempts between 09:00 and 09:02 from the same source IP address, `192.0.2.10`.
